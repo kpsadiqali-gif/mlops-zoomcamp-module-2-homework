@@ -1,0 +1,7 @@
+data/
+output/
+artifacts/
+mlflow.db
+.venv/
+__pycache__/
+.ipynb_checkpoints/
